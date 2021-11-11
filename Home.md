@@ -10,4 +10,4 @@ This is a test repository for class.
 
 # Image
 
-
+![This is a bird](https://github.com/mleonarr/Test_repository_for_course/blob/main/rufous-5111260_640_small.jpg)
