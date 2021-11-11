@@ -1,4 +1,8 @@
-Welcome to the Test_repository_for_course wiki!
+# Test repository
+
+This is a test repository for class.
+
+## Table
 
 | col1 | col2 | col3 |
 --- | --- | ---
