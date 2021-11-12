@@ -2,7 +2,7 @@
 1. [Table](#Table)
 2. [Image](#Image)
 3. [Link](#Link)
-4. [Ordered List](#Ordered-List)
+4. [Numbered List](#Numbered-List)
 5. [Video](#Video)
 
 # Table
@@ -17,7 +17,7 @@
 # Link
 [Send me an email](mailto:mayra.leon.arr@gmail.com)
 
-# Ordered List
+# Numbered List
 1. Step 1
 2. Step 2
 3. Step 3
