@@ -15,7 +15,7 @@
 ![This is a bird](https://github.com/mleonarr/Test_repository_for_course/blob/main/rufous-5111260_640_small.jpg)
 
 # Link
-[Send me an email](mailto:mayra.leon.arr@gmail.com)
+[Send me an email](mailto:info@myname.com)
 
 # Numbered List
 1. Step 1
